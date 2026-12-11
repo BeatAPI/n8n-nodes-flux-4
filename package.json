@@ -1,0 +1,62 @@
+{
+  "name": "n8n-nodes-flux-4",
+  "version": "1.0.0",
+  "description": "n8n community node for Flux 4 via BeatAPI (flux-3.1-image): Flux 4 watchlist integration running today on BeatAPI live FLUX 3.1 Image (Fast $0.015 / Quality $0.03, 1K–4K, up to 10 free reference images).",
+  "keywords": [
+    "flux-4",
+    "flux-4-api",
+    "flux-3-1",
+    "flux-image",
+    "black-forest-labs",
+    "bfl",
+    "ai-image",
+    "ai-image-generation",
+    "text-to-image",
+    "image-to-image",
+    "image-editing",
+    "4k-image",
+    "image-api",
+    "generative-ai",
+    "beatapi",
+    "n8n",
+    "n8n-nodes",
+    "n8n-community-node",
+    "n8n-community-node-package",
+    "workflow-automation"
+  ],
+  "license": "MIT",
+  "homepage": "https://beatapi.io/flux-3-1-image-api",
+  "author": {
+    "name": "BeatAPI",
+    "email": "support@beatapi.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeatAPI/n8n-nodes-flux-4.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/native-workflow.test.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/BeatApiApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/BeatApiFlux4/BeatApiFlux4.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "n8n-workflow": "^1.82.0",
+    "typescript": "^5.8.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
